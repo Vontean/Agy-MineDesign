@@ -1,0 +1,15 @@
+{
+  "name": "minedesign",
+  "displayName": "MineDesign",
+  "version": "0.1.0",
+  "description": "Connect local MineDesign into Antigravity: build, preview, annotate, and iterate on designs and design systems directly in the side pane.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Vontean"
+  },
+  "suggestedPrompts": [
+    "在侧边栏打开 MineDesign",
+    "用 MineDesign 做一份简洁的产品登录页设计稿",
+    "看一下我在 MineDesign 里的标注并按反馈修改"
+  ]
+}

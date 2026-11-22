@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "minedesign": {
+      "command": "bash",
+      "args": [
+        "${PLUGIN_ROOT}/bin/run-mcp.sh"
+      ]
+    }
+  }
+}
